@@ -1,4 +1,4 @@
-FROM golang:1.27.4
+FROM golang:1.27.5
 
 ARG upx_version=5.0.1
 ARG GOPROXY
